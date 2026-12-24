@@ -1,0 +1,6 @@
+# The LAST matching line wins, so the broad rule comes first and the strict ones below it.
+*                 @jka-actions-test/t202-developers
+/src/             @jka-actions-test/t202-payments-owners
+/infra/           @jka-actions-test/t202-payments-owners
+# Whoever can edit these files can change who reviews and what "green" means.
+/.github/         @jka-actions-test/t202-payments-owners
